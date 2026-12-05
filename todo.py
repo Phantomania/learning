@@ -11,6 +11,7 @@ while True:
         number = input("Task number: ")
         if number.isdecimal() and 1 <= int(number) <= len(tasks):
             tasks.pop(int(number) - 1)
+            print("Task done!")
         else:
             print("Invalid number")
     elif choice == "4":
